@@ -1,0 +1,227 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAV*/
+/* Navigation bar */
+nav {
+    background-color: #2c6e49; /* dark green */
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: center; /* center links horizontally */
+    gap: 2rem; /* space between links */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #ffffff;
+    color: #2c6e49;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Optional: make nav sticky at top */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Optional: responsive nav on small screens */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+/*NAV END*/
+
+.hero {
+    background-color: #2c6e49;
+    color: #ffffff;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    margin-bottom: 2rem;
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 6px;
+}
+
+h2 {
+    margin-bottom: 0.75rem;
+    color: #2c6e49;
+}
+
+.details ul {
+    list-style-type: none;
+}
+
+.details li {
+    margin-bottom: 0.5rem;
+}
+
+.register button {
+    background-color: #2c6e49;
+    color: #ffffff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.register button:hover {
+    background-color: #24583b;
+}
+
+.hidden {
+    display: none;
+    margin-top: 1rem;
+    color: #2c6e49;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #eeeeee;
+    font-size: 0.9rem;
+}
+
+/*. EVENTS PAGE*/
+
+.events-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+.event-hero {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.event-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.event-image-wrapper {
+    width: 400px;
+    height: 400px;
+    margin: 2rem auto;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.event-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Mobile-friendly */
+@media (max-width: 480px) {
+    .event-image-wrapper {
+        width: 90%;
+        aspect-ratio: 1 / 1;
+        height: auto;
+    }
+}
+
+.event-subtitle {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.event-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.event-card {
+    background: #f9f9f9;
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+.event-card h2 {
+    margin-bottom: 1rem;
+}
+
+.event-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.event-card li {
+    margin-bottom: 0.75rem;
+}
+
+.register-btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    background: #2c6bed;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.register-btn:hover {
+    background: #1f54c7;
+}
+
+.event-description h2 {
+    margin-bottom: 1rem;
+}
+
+.event-description p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+/* Mobile Friendly */
+@media (max-width: 768px) {
+    .event-details {
+        grid-template-columns: 1fr;
+    }
+}
